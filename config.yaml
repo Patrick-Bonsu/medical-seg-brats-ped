@@ -1,0 +1,15 @@
+# Dataset
+dataset: BraTS2023-PED
+source: synapse:syn51514108
+labels:
+  0: background
+  1: SNFH      # surrounding non-enhancing FLAIR hyperintensity
+  2: NETC      # non-enhancing tumor core
+  3: ET        # enhancing tumor
+
+# Expected Dice scores for a working U-Net on PED
+# (slightly harder than GLI due to smaller dataset and pediatric tumor diversity)
+baseline_dice:
+  whole_tumor: 0.87
+  tumor_core:  0.82
+  enhancing_tumor: 0.75
