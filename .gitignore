@@ -25,3 +25,6 @@ torch-env/
 
 # Mac clutter
 .DS_Store
+
+# Gradio cache
+.gradio/

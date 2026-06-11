@@ -314,7 +314,7 @@ def build_interface():
 if __name__ == '__main__':
     demo = build_interface()
     demo.launch(
-        share=False,        # set True to get a public URL
+        share=True,        # set True to get a public URL
         server_port=7860,
         show_error=True,
     )
