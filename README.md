@@ -148,7 +148,7 @@ pip install huggingface_hub
 python -c "
 from huggingface_hub import hf_hub_download
 hf_hub_download(
-    repo_id='Patrik-Bonsu/brats-ped-unet',
+    repo_id='Patrick-Bonsu/brats-ped-unet',
     filename='best_model.pth',
     local_dir='checkpoints/'
 )
